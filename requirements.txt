@@ -1,0 +1,24 @@
+# AMANI: dependencies for running the notebooks outside Colab.
+# In Colab, the %pip cells at the top of each notebook install these for you.
+# Minimum versions are the ones the notebooks were written against.
+
+torch
+transformers>=5.24.1
+trl>=1.19.0
+peft>=0.22.0
+datasets>=5.2.0
+accelerate
+huggingface_hub
+
+# Data expansion (build notebook only)
+google-genai
+
+# Evaluation (build notebook only)
+sacrebleu
+rouge_score
+bert_score
+scikit-learn
+pandas
+
+# Chat window (chatbot notebook only)
+gradio

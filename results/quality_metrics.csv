@@ -1,0 +1,7 @@
+lang,system,n,BLEU,chrF,ROUGE-L,BERTScore_F1
+english,base,20,0.29,18.79,0.0837,0.8586
+english,finetuned,20,4.83,24.8,0.2026,0.9076
+kiswahili,base,20,0.1,15.98,0.033,0.8256
+kiswahili,finetuned,20,1.82,23.78,0.1185,0.8783
+sheng,base,20,0.11,15.71,0.0268,0.8226
+sheng,finetuned,20,0.66,18.2,0.0992,0.868

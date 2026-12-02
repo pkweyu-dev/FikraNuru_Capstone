@@ -1,0 +1,45 @@
+# ---- Model weights and training output (share the adapter via a private Hugging Face repo instead) ----
+amani-gemma3-1b-lora/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# ---- Data and review files (may hold conversations or counsellor notes) ----
+*.jsonl
+translation_review*.csv
+test_generations.csv
+counsellor_audit_sheet*.csv
+review_log*.csv
+amani_results.zip
+data/
+
+# Small metric tables are fine to commit
+!results/*.csv
+
+# ---- Secrets ----
+.env
+*.env
+secrets.*
+hf_token*
+credentials*.json
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# ---- Gradio ----
+.gradio/
+flagged/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
