@@ -156,4 +156,4 @@ If you use this work, please cite the dataset:
 
 ## Acknowledgements
 
-FikraNuru capstone programme · Strathmore University for the Sheng Mental Health Dataset · Google for Gemma and Gemini · Hugging Face `transformers`, `trl`, `peft` and Gradio.
+FikraNuru capstone programme · Strathmore University for the Sheng Mental Health Dataset · Google for Gemma and Gemini · Hugging Face `transformers`, `trl`, `peft` and Gradio. Fate Foundation and AIMS for the knowledge and experience during the Upskilling AI Africa workshop
